@@ -1,4 +1,4 @@
-# Now a part of JPJOHNSON_WTF/ what the fuck and bullshit comedy no other information available flr ggtc it bo longer functions 
+# Now a part of JPJOHNSON_WTF/ what the fuck and bullshit comedy no other information available for ggtc it no longer functions 
 
 GGTC.info-GGTCMULTIMULTIVERS3-MASTER-PLATFORM-Date-June-5-2026
 
